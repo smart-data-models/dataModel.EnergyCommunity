@@ -7,7 +7,7 @@ Version: 0.0.1
 A collective entity representing an energy community enabling shared production, consumption, and storage of energy among its members.
 ### Specification
 
-Link to the [interactive specification](https://swagger.lab.fiware.org/?url=https://smart-data-models.github.io/dataModel.EnergyCommunity/EnergyCommunity/swagger.yaml)
+Link to the [interactive specification](https://smart-data-models.github.io/data-models/swagger-viewer/?url=https://smart-data-models.github.io/dataModel.EnergyCommunity/EnergyCommunity/swagger.yaml)
 
 Link to the [specification](https://github.com/smart-data-models/dataModel.EnergyCommunity/blob/master/EnergyCommunity/doc/spec.md)
 
